@@ -1,0 +1,237 @@
+{
+ "version": "auto-py-to-exe-configuration_v1",
+ "pyinstallerOptions": [
+  {
+   "optionDest": "noconfirm",
+   "value": true
+  },
+  {
+   "optionDest": "filenames",
+   "value": "C:/Users/Administrador/PycharmProjects/panel_pedidos/main.py"
+  },
+  {
+   "optionDest": "onefile",
+   "value": false
+  },
+  {
+   "optionDest": "console",
+   "value": false
+  },
+  {
+   "optionDest": "icon_file",
+   "value": "C:/Users/Administrador/PycharmProjects/cayal/iconos/icono_logo.ico"
+  },
+  {
+   "optionDest": "name",
+   "value": "panel_pedidos_v101"
+  },
+  {
+   "optionDest": "clean_build",
+   "value": false
+  },
+  {
+   "optionDest": "strip",
+   "value": false
+  },
+  {
+   "optionDest": "noupx",
+   "value": false
+  },
+  {
+   "optionDest": "disable_windowed_traceback",
+   "value": false
+  },
+  {
+   "optionDest": "uac_admin",
+   "value": false
+  },
+  {
+   "optionDest": "uac_uiaccess",
+   "value": false
+  },
+  {
+   "optionDest": "argv_emulation",
+   "value": false
+  },
+  {
+   "optionDest": "bootloader_ignore_signals",
+   "value": false
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/Administrador/PycharmProjects/panel_pedidos/agregar_epecificaciones.py;."
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/Administrador/PycharmProjects/panel_pedidos/agregar_manualmente.py;."
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/Administrador/PycharmProjects/panel_pedidos/agregar_partida_produccion.py;."
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/Administrador/PycharmProjects/panel_pedidos/buscar_clientes.py;."
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/Administrador/PycharmProjects/panel_pedidos/buscar_generales_cliente.py;."
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/Administrador/PycharmProjects/panel_pedidos/buscar_generales_cliente_cartera.py;."
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/Administrador/PycharmProjects/panel_pedidos/buscar_info_cif.py;."
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/Administrador/PycharmProjects/panel_pedidos/buscar_pedido.py;."
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/Administrador/PycharmProjects/panel_pedidos/cancelar_pedido.py;."
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/Administrador/PycharmProjects/panel_pedidos/configurar_pedido.py;."
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/Administrador/PycharmProjects/panel_pedidos/controlador_captura.py;."
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/Administrador/PycharmProjects/panel_pedidos/controlador_panel_pedidos.py;."
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/Administrador/PycharmProjects/panel_pedidos/controlador_saldar_cartera.py;."
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/Administrador/PycharmProjects/panel_pedidos/direccion_cliente.py;."
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/Administrador/PycharmProjects/panel_pedidos/direcciones_adicionales.py;."
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/Administrador/PycharmProjects/panel_pedidos/editar_caracteristicas_pedido.py;."
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/Administrador/PycharmProjects/panel_pedidos/editar_partida.py;."
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/Administrador/PycharmProjects/panel_pedidos/editar_partida_produccion.py;."
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/Administrador/PycharmProjects/panel_pedidos/editar_pedido.py;."
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/Administrador/PycharmProjects/panel_pedidos/finalizar_surtido.py;."
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/Administrador/PycharmProjects/panel_pedidos/formulario_cliente.py;."
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/Administrador/PycharmProjects/panel_pedidos/generador_ticket_cliente.py;."
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/Administrador/PycharmProjects/panel_pedidos/generador_ticket_produccion.py;."
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/Administrador/PycharmProjects/panel_pedidos/historial_cliente.py;."
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/Administrador/PycharmProjects/panel_pedidos/historial_pedido.py;."
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/Administrador/PycharmProjects/panel_pedidos/horario_acumulado.py;."
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/Administrador/PycharmProjects/panel_pedidos/informacion_producto.py;."
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/Administrador/PycharmProjects/panel_pedidos/interfaz_captura.py;."
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/Administrador/PycharmProjects/panel_pedidos/interfaz_panel_pedidos.py;."
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/Administrador/PycharmProjects/panel_pedidos/interfaz_saldar_cartera.py;."
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/Administrador/PycharmProjects/panel_pedidos/llamar_instancia_captura.py;."
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/Administrador/PycharmProjects/panel_pedidos/modelo_captura.py;."
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/Administrador/PycharmProjects/panel_pedidos/modelo_panel_pedidos.py;."
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/Administrador/PycharmProjects/panel_pedidos/panel_direcciones.py;."
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/Administrador/PycharmProjects/panel_pedidos/panel_principal_cliente.py;."
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/Administrador/PycharmProjects/panel_pedidos/saldar_documentos.py;."
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/Administrador/PycharmProjects/panel_pedidos/selector_tipo_documento.py;."
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/Administrador/PycharmProjects/panel_pedidos/temp.png;."
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/Administrador/PycharmProjects/panel_pedidos/ticket_pedido_cliente.py;."
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/Administrador/PycharmProjects/cayal;cayal/"
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/Administrador/PycharmProjects/panel_pedidos/controlador_verificador.py;."
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/Administrador/PycharmProjects/panel_pedidos/verificador_precios.py;."
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/Administrador/PycharmProjects/panel_pedidos/capturado_vs_producido.py;."
+  }
+ ],
+ "nonPyinstallerOptions": {
+  "increaseRecursionLimit": false,
+  "manualArguments": ""
+ }
+}

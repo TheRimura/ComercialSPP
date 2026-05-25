@@ -1,0 +1,16 @@
+Metadata-Version: 2.4
+Name: cayal
+Version: 0.1
+Summary: Bibliotecas usadas en la creación de proyectos de carnes cayal
+Home-page: https://github.com/minercanseco/cayal
+Author: Miner Canseco
+Author-email: miner_canseco@hotmail.com
+Requires-Dist: ttkbootstrap
+Requires-Dist: Pillow
+Requires-Dist: pyodbc
+Requires-Dist: bcrypt
+Dynamic: author
+Dynamic: author-email
+Dynamic: home-page
+Dynamic: requires-dist
+Dynamic: summary

@@ -1,0 +1,173 @@
+{
+ "version": "auto-py-to-exe-configuration_v1",
+ "pyinstallerOptions": [
+  {
+   "optionDest": "noconfirm",
+   "value": true
+  },
+  {
+   "optionDest": "filenames",
+   "value": "C:/Users/Administrador/PycharmProjects/empleados_cayal/main.py"
+  },
+  {
+   "optionDest": "onefile",
+   "value": false
+  },
+  {
+   "optionDest": "console",
+   "value": false
+  },
+  {
+   "optionDest": "icon_file",
+   "value": "C:/Users/Administrador/PycharmProjects/cayal/iconos/icono_logo.ico"
+  },
+  {
+   "optionDest": "name",
+   "value": "empleados_cayal_v51"
+  },
+  {
+   "optionDest": "clean_build",
+   "value": false
+  },
+  {
+   "optionDest": "strip",
+   "value": false
+  },
+  {
+   "optionDest": "noupx",
+   "value": false
+  },
+  {
+   "optionDest": "disable_windowed_traceback",
+   "value": false
+  },
+  {
+   "optionDest": "uac_admin",
+   "value": false
+  },
+  {
+   "optionDest": "uac_uiaccess",
+   "value": false
+  },
+  {
+   "optionDest": "argv_emulation",
+   "value": false
+  },
+  {
+   "optionDest": "bootloader_ignore_signals",
+   "value": false
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/Administrador/PycharmProjects/empleados_cayal/bloquear_credito_empleado.py;."
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/Administrador/PycharmProjects/empleados_cayal/bloquear_vales_empleado.py;."
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/Administrador/PycharmProjects/empleados_cayal/capturar_empleado.py;."
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/Administrador/PycharmProjects/empleados_cayal/clasificar_empleados.py;."
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/Administrador/PycharmProjects/empleados_cayal/controlador_panel_principal.py;."
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/Administrador/PycharmProjects/empleados_cayal/credito_empleados.py;."
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/Administrador/PycharmProjects/empleados_cayal/editar_empleado.py;."
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/Administrador/PycharmProjects/empleados_cayal/enviar_correo_aviso.py;."
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/Administrador/PycharmProjects/empleados_cayal/enviar_correo_nomina.py;."
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/Administrador/PycharmProjects/empleados_cayal/generar_horarios.py;."
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/Administrador/PycharmProjects/empleados_cayal/historial_crediticio.py;."
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/Administrador/PycharmProjects/empleados_cayal/historial_envio_correos.py;."
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/Administrador/PycharmProjects/empleados_cayal/historial_vales.py;."
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/Administrador/PycharmProjects/empleados_cayal/informacion_bloqueo_credito.py;."
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/Administrador/PycharmProjects/empleados_cayal/informacion_bloqueo_vales.py;."
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/Administrador/PycharmProjects/empleados_cayal/interfaz_panel_principal.py;."
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/Administrador/PycharmProjects/empleados_cayal/main.spec;."
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/Administrador/PycharmProjects/empleados_cayal/pip;."
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/Administrador/PycharmProjects/empleados_cayal/preparar_correo_nomina.py;."
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/Administrador/PycharmProjects/empleados_cayal/procesar_archivo_horarios.py;."
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/Administrador/PycharmProjects/empleados_cayal/requirements.txt;."
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/Administrador/PycharmProjects/empleados_cayal/vales.py;."
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/Administrador/PycharmProjects/empleados_cayal/reportes;reportes/"
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/Administrador/PycharmProjects/empleados_cayal/Comprobantes;Comprobantes/"
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/Administrador/PycharmProjects/cayal;cayal/"
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/Administrador/PycharmProjects/empleados_cayal/avisos.py;."
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/Administrador/PycharmProjects/empleados_cayal/enviar_correo_aviso.py;."
+  }
+ ],
+ "nonPyinstallerOptions": {
+  "increaseRecursionLimit": true,
+  "manualArguments": ""
+ }
+}

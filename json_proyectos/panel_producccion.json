@@ -1,0 +1,153 @@
+{
+ "version": "auto-py-to-exe-configuration_v1",
+ "pyinstallerOptions": [
+  {
+   "optionDest": "noconfirm",
+   "value": true
+  },
+  {
+   "optionDest": "filenames",
+   "value": "C:/Users/Administrador/PycharmProjects/panel_produccion/main.py"
+  },
+  {
+   "optionDest": "onefile",
+   "value": false
+  },
+  {
+   "optionDest": "console",
+   "value": false
+  },
+  {
+   "optionDest": "icon_file",
+   "value": "C:/Users/Administrador/PycharmProjects/cayal/iconos/icono_logo.ico"
+  },
+  {
+   "optionDest": "name",
+   "value": "panel_produccion_v71"
+  },
+  {
+   "optionDest": "clean_build",
+   "value": false
+  },
+  {
+   "optionDest": "strip",
+   "value": false
+  },
+  {
+   "optionDest": "noupx",
+   "value": false
+  },
+  {
+   "optionDest": "disable_windowed_traceback",
+   "value": false
+  },
+  {
+   "optionDest": "uac_admin",
+   "value": false
+  },
+  {
+   "optionDest": "uac_uiaccess",
+   "value": false
+  },
+  {
+   "optionDest": "argv_emulation",
+   "value": false
+  },
+  {
+   "optionDest": "bootloader_ignore_signals",
+   "value": false
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/Administrador/PycharmProjects/panel_produccion/agregar_error.py;."
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/Administrador/PycharmProjects/panel_produccion/agregar_mensaje_pedido.py;."
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/Administrador/PycharmProjects/panel_produccion/agregar_partida_produccion.py;."
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/Administrador/PycharmProjects/panel_produccion/asignar_equipo_producccion_pedidos.py;."
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/Administrador/PycharmProjects/panel_produccion/asignar_pedido.py;."
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/Administrador/PycharmProjects/panel_produccion/buscar_pedido.py;."
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/Administrador/PycharmProjects/panel_produccion/controlador_panel_produccion.py;."
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/Administrador/PycharmProjects/panel_produccion/controlador_surtir_pedido.py;."
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/Administrador/PycharmProjects/panel_produccion/editar_partida_produccion.py;."
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/Administrador/PycharmProjects/panel_produccion/finalizar_surtido.py;."
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/Administrador/PycharmProjects/panel_produccion/generador_ticket_produccion.py;."
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/Administrador/PycharmProjects/panel_produccion/historial_pedido.py;."
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/Administrador/PycharmProjects/panel_produccion/horario_acumulado.py;."
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/Administrador/PycharmProjects/panel_produccion/interfaz_panel_produccion.py;."
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/Administrador/PycharmProjects/panel_produccion/interfaz_surtir_pedido.py;."
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/Administrador/PycharmProjects/panel_produccion/modelo_panel_produccion.py;."
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/Administrador/PycharmProjects/panel_produccion/modelo_surtir_pedido.py;."
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/Administrador/PycharmProjects/panel_produccion/productos_acumulados.py;."
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/Administrador/PycharmProjects/panel_produccion/qodana.yaml;."
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/Administrador/PycharmProjects/panel_produccion/surtir_producto_kilo.py;."
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/Administrador/PycharmProjects/cayal;cayal/"
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/Administrador/PycharmProjects/panel_produccion/taras_pedidos.py;."
+  }
+ ],
+ "nonPyinstallerOptions": {
+  "increaseRecursionLimit": true,
+  "manualArguments": ""
+ }
+}

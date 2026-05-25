@@ -1,0 +1,97 @@
+{
+ "version": "auto-py-to-exe-configuration_v1",
+ "pyinstallerOptions": [
+  {
+   "optionDest": "noconfirm",
+   "value": true
+  },
+  {
+   "optionDest": "filenames",
+   "value": "C:/Users/Administrador/PycharmProjects/cobro_rapido_cayal/main.py"
+  },
+  {
+   "optionDest": "onefile",
+   "value": false
+  },
+  {
+   "optionDest": "console",
+   "value": false
+  },
+  {
+   "optionDest": "icon_file",
+   "value": "C:/Users/Administrador/PycharmProjects/cayal/iconos/icono_logo.ico"
+  },
+  {
+   "optionDest": "name",
+   "value": "cobro_rapido_v30"
+  },
+  {
+   "optionDest": "clean_build",
+   "value": false
+  },
+  {
+   "optionDest": "strip",
+   "value": false
+  },
+  {
+   "optionDest": "noupx",
+   "value": false
+  },
+  {
+   "optionDest": "disable_windowed_traceback",
+   "value": false
+  },
+  {
+   "optionDest": "uac_admin",
+   "value": false
+  },
+  {
+   "optionDest": "uac_uiaccess",
+   "value": false
+  },
+  {
+   "optionDest": "argv_emulation",
+   "value": false
+  },
+  {
+   "optionDest": "bootloader_ignore_signals",
+   "value": false
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/Administrador/PycharmProjects/cobro_rapido_cayal/abrir_cajon.py;."
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/Administrador/PycharmProjects/cobro_rapido_cayal/controlador_cobro_rapido.py;."
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/Administrador/PycharmProjects/cobro_rapido_cayal/editar_cobro.py;."
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/Administrador/PycharmProjects/cobro_rapido_cayal/interfaz_cobro_rapido.py;."
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/Administrador/PycharmProjects/cobro_rapido_cayal/panel_principal.py;."
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/Administrador/PycharmProjects/cobro_rapido_cayal/popup_editar_cobro.py;."
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/Administrador/PycharmProjects/cobro_rapido_cayal/registro_vouchers.py;."
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/Administrador/PycharmProjects/cayal;cayal/"
+  }
+ ],
+ "nonPyinstallerOptions": {
+  "increaseRecursionLimit": true,
+  "manualArguments": ""
+ }
+}

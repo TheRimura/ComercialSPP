@@ -1,0 +1,169 @@
+{
+ "version": "auto-py-to-exe-configuration_v1",
+ "pyinstallerOptions": [
+  {
+   "optionDest": "noconfirm",
+   "value": true
+  },
+  {
+   "optionDest": "filenames",
+   "value": "C:/Users/Administrador/PycharmProjects/panel_logistica/main.py"
+  },
+  {
+   "optionDest": "onefile",
+   "value": false
+  },
+  {
+   "optionDest": "console",
+   "value": false
+  },
+  {
+   "optionDest": "icon_file",
+   "value": "C:/Users/Administrador/PycharmProjects/cayal/iconos/icono_logo.ico"
+  },
+  {
+   "optionDest": "name",
+   "value": "panel_logistica_v105"
+  },
+  {
+   "optionDest": "clean_build",
+   "value": false
+  },
+  {
+   "optionDest": "strip",
+   "value": false
+  },
+  {
+   "optionDest": "noupx",
+   "value": false
+  },
+  {
+   "optionDest": "disable_windowed_traceback",
+   "value": false
+  },
+  {
+   "optionDest": "uac_admin",
+   "value": false
+  },
+  {
+   "optionDest": "uac_uiaccess",
+   "value": false
+  },
+  {
+   "optionDest": "argv_emulation",
+   "value": false
+  },
+  {
+   "optionDest": "bootloader_ignore_signals",
+   "value": false
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/Administrador/PycharmProjects/panel_logistica/agregar_cheque.py;."
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/Administrador/PycharmProjects/panel_logistica/agregar_depositos.py;."
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/Administrador/PycharmProjects/panel_logistica/agregar_mensaje_pedido.py;."
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/Administrador/PycharmProjects/panel_logistica/asignaciones.py;."
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/Administrador/PycharmProjects/panel_logistica/asignar_cartera.py;."
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/Administrador/PycharmProjects/panel_logistica/asignar_equipo_producccion_pedidos.py;."
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/Administrador/PycharmProjects/panel_logistica/asignar_pedido.py;."
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/Administrador/PycharmProjects/panel_logistica/contador_divisa.py;."
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/Administrador/PycharmProjects/panel_logistica/controlador_panel_logistica.py;."
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/Administrador/PycharmProjects/panel_logistica/dar_salida.py;."
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/Administrador/PycharmProjects/panel_logistica/depositos_recibidos.py;."
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/Administrador/PycharmProjects/panel_logistica/finalizar_surtido_almacen.py;."
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/Administrador/PycharmProjects/panel_logistica/historial_pedido.py;."
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/Administrador/PycharmProjects/panel_logistica/horario_acumulado.py;."
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/Administrador/PycharmProjects/panel_logistica/interfaz_panel_logistica.py;."
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/Administrador/PycharmProjects/panel_logistica/modelo_panel_logistica.py;."
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/Administrador/PycharmProjects/panel_logistica/pedidos_en_proceso.py;."
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/Administrador/PycharmProjects/panel_logistica/ver_asignaciones.py;."
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/Administrador/PycharmProjects/panel_logistica/aceptar_depositos_vendedores.py;."
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/Administrador/PycharmProjects/panel_logistica/asignar_pedido_codigo_barras.py;."
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/Administrador/PycharmProjects/panel_logistica/buscar_pedido.py;."
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/Administrador/PycharmProjects/panel_logistica/reportes.py;."
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/Administrador/PycharmProjects/panel_logistica/imprimir_liquidaciones.py;."
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/Administrador/PycharmProjects/panel_logistica/corte_de_caja.py;."
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/Administrador/PycharmProjects/panel_logistica/buscar_generales_cliente.py;."
+  },
+  {
+   "optionDest": "datas",
+   "value": "C:/Users/Administrador/PycharmProjects/cayal;cayal/"
+  }
+ ],
+ "nonPyinstallerOptions": {
+  "increaseRecursionLimit": true,
+  "manualArguments": ""
+ }
+}
